@@ -1,0 +1,3 @@
+Hello World
+WIX1002 Fundamentals of Programming
+Java file input and output
